@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Journal</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="fontes.css">
+<link rel="stylesheet" href="style.css">
+<meta name="description" content="Agenda e diário de 2027.">
+<meta name="theme-color" content="#ffeaf4">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Journal">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="180.png">
+<link rel="icon" href="192.png">
+</head>
+<body data-v="home">
+<div id="splash" role="button" tabindex="0" aria-label="Entrar no diário"></div>
+<aside id="side">
+  <a id="logo" href="#home">Journal</a>
+  <button id="find" data-act="find"></button>
+  <nav id="nav" aria-label="Seções"></nav>
+  <div id="tools"><span id="saved" role="status"></span><button class="ib" id="find2" data-act="find" aria-label="Buscar em tudo"></button><button class="ib" id="snd" data-act="sound"></button><button class="ib" id="gear" data-act="settings" aria-label="Ajustes"></button></div>
+</aside>
+<div id="main">
+  <div id="notice" hidden></div>
+  <main id="app" tabindex="-1"></main>
+</div>
+<nav id="dock" aria-label="Atalhos"></nav>
+<dialog id="dlg" aria-labelledby="dlgt"></dialog>
+<div id="pops" aria-live="polite"></div>
+<div id="toasts" popover="manual" role="status"></div>
+<script src="art.js"></script>
+<script src="store.js"></script>
+<script src="recap.js"></script>
+<script src="studio.js"></script>
+<script src="offline.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
