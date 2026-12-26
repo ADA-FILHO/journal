@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>pt-BR</string>
+    <key>CFBundleDisplayName</key>
+    <string>Journal</string>
+    <key>UIUserInterfaceStyle</key>
+    <string>Light</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Para tirar fotos e colocar no seu diário.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Para salvar as imagens da retrospectiva nas suas fotos.</string>
+</dict>
+</plist>
